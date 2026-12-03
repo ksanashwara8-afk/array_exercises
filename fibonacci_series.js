@@ -1,4 +1,4 @@
-function fibonacci(limit) {
+const fibonacci = (limit) => {
     let first = 0;
     let second = 1;
     const series = [];
@@ -9,5 +9,5 @@ function fibonacci(limit) {
         second = sum;
     }
     return series;
-}
+};
 console.log(fibonacci(5));
