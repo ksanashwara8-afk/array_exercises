@@ -1,4 +1,4 @@
-function reverseFibonacci(limit) {
+const reverseFibonacci = (limit) => {
     let first = 0;
     let second = 1;
     const series = [];
@@ -9,5 +9,5 @@ function reverseFibonacci(limit) {
         second = sum;
     }
     return series;
-}
+};
 console.log(reverseFibonacci(4));
